@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>FaceAttend AI - Smart Face Recognition Attendance System</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="FaceAttend AI is an enterprise-grade face recognition attendance system for colleges and universities. Capture RTSP CCTV streams, register students, track timetables, and audit manual status overrides.">
+  <meta name="keywords" content="face recognition, attendance tracker, CCTV surveillance, university management, SaaS attendance, biometrics">
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Core Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Print Stylesheet for reports formatting -->
+  <style media="print">
+    body {
+      background: white !important;
+      color: black !important;
+    }
+    .sidebar, .app-header, .filters-bar, .dev-switcher, .btn-primary, .btn-secondary, .btn-outline, .btn-danger, .pagination-container, .modal-overlay {
+      display: none !important;
+    }
+    .main-wrapper {
+      margin-left: 0 !important;
+    }
+    .panel-card {
+      border: none !important;
+      box-shadow: none !important;
+      background: white !important;
+    }
+    .custom-table th, .custom-table td {
+      border-bottom: 1px solid #ccc !important;
+      color: black !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Core App Layout Grid -->
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar">
+      <!-- Generated via app.js -->
+    </aside>
+
+    <!-- Content Workspace Shell -->
+    <main class="main-wrapper">
+      
+      <!-- Sticky Application Header -->
+      <header class="app-header" id="app-header">
+        <!-- Generated via app.js -->
+      </header>
+
+      <!-- Dynamic View Container -->
+      <div class="content-body" id="content-body">
+        <!-- Dynamic components load here -->
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Global Popup Dialog Overlay -->
+  <div class="modal-overlay" id="modal-overlay">
+    <!-- Generated dynamically via app.js -->
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- FLOATING DEV ROLE SWITCHER -->
+  <div class="dev-switcher">
+    <span class="dev-switcher-title"><i data-lucide="cpu" style="width:12px; height:12px; display:inline-block; margin-right:4px;"></i> Workspace Role:</span>
+    <select id="dev-role-select">
+      <option value="Super Admin">Super Admin</option>
+      <option value="College Admin">College Admin</option>
+      <option value="Faculty">Faculty</option>
+      <option value="Student">Student</option>
+    </select>
+  </div>
+
+  <!-- Lucide Icon Library (CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Core Script Stack -->
+  <script src="supabaseMock.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
